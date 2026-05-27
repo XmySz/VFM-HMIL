@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# IDE and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Project specific ignores (weight, log, and result directories)
+runs/
+output/
+output_weights/
+test_results/
+BestCheckpoint/
+attention_vis/
+
+# Big data and weights
+*.pt
+*.pth
+*.ckpt
+*.xlsx
+
+# Media output (excluding figures in docs if any)
+*.png
+*.pdf
+*.tiff
+*.jpg
+*.jpeg
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
